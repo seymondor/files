@@ -88,7 +88,7 @@ p { text-wrap: pretty; }
   align-items: center;
   gap: 9px;
   color: var(--accent-deep);
-  font-size: .75rem;
+  font-size: .875rem;
   font-weight: 750;
   letter-spacing: .105em;
   text-transform: uppercase;
@@ -173,7 +173,7 @@ h2 { font-size: clamp(2rem, 4.1vw, 3.7rem); }
 .about-copy p { max-width: 64ch; margin-top: 19px; color: var(--muted); line-height: 1.7; }
 .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
 .skills > div { min-width: 0; padding: 14px 15px; border: 1px solid var(--line); border-radius: 12px; background: #fdfdfa; }
-.skills dt { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: .83rem; }
+.skills dt { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: .875rem; }
 .skills dd { margin-top: 6px; font-weight: 690; }
 .line-icon {
   flex: 0 0 auto;
@@ -200,7 +200,7 @@ h2 { font-size: clamp(2rem, 4.1vw, 3.7rem); }
 }
 .project-image { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .project-copy { display: flex; flex: 1; flex-direction: column; align-items: start; padding: 17px 20px 13px; }
-.project-category { margin-bottom: 8px; color: var(--accent-deep); font-size: .72rem; font-weight: 720; letter-spacing: .075em; text-transform: uppercase; }
+.project-category { margin-bottom: 8px; color: var(--accent-deep); font-size: .875rem; font-weight: 720; letter-spacing: .075em; text-transform: uppercase; }
 .project h3 { font-size: 1.7rem; }
 .project p { margin: 9px 0 12px; color: var(--muted); font-size: .92rem; }
 .project-open {
@@ -254,7 +254,7 @@ h2 { font-size: clamp(2rem, 4.1vw, 3.7rem); }
 
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 82px; padding-block: 14px; }
-.copyright, .footer-contacts { color: var(--muted); font-size: .83rem; }
+.copyright, .footer-contacts { color: var(--muted); font-size: .875rem; }
 .footer-contacts { display: flex; gap: 6px 18px; flex-wrap: wrap; }
 .footer-contacts a:hover { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 4px; }
 .footer-social { display: flex; gap: 7px; }
@@ -333,4 +333,69 @@ h2 { font-size: clamp(2rem, 4.1vw, 3.7rem); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .button { transition: none; }
+}
+
+
+.about { display: block; }
+.about-overview {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr;
+  align-items: start;
+  gap: clamp(25px, 6vw, 92px);
+}
+.about-copy p + p { margin-top: 15px; }
+.skills { padding-top: 5px; }
+.hero-lead { max-width: 24ch; line-height: 1.22; }
+.education { margin-top: clamp(32px, 4vw, 54px); }
+.education > h3, .development h3 {
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+  line-height: 1.16;
+  letter-spacing: -.035em;
+}
+.education-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(22px, 5vw, 68px);
+  margin-top: 22px;
+}
+.education h4 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  font-weight: 720;
+  line-height: 1.4;
+  letter-spacing: -.015em;
+}
+.education p, .development p { color: var(--muted); line-height: 1.7; }
+.education p + p, .development p + p { margin-top: 12px; }
+.development {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr;
+  gap: clamp(25px, 6vw, 72px);
+  margin-top: clamp(32px, 4vw, 54px);
+  align-items: start;
+}
+.career > p:first-of-type { margin-top: 16px; }
+.achievement {
+  padding: clamp(20px, 2.8vw, 34px);
+  border: 1px solid #d5cdef;
+  border-radius: 17px;
+  background: var(--lavender);
+}
+.achievement .achievement-year {
+  margin-bottom: 12px;
+  color: var(--accent-deep);
+  font-size: .875rem;
+  font-weight: 700;
+}
+.achievement .achievement-result { margin-top: 16px; color: var(--ink); }
+@media (max-width: 760px) {
+  .about-overview, .education-columns, .development {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .skills { padding-top: 0; }
+}
+
+@media (max-width: 355px) {
+  .site-nav { gap: 0; }
+  .site-nav a { padding-inline: 0; font-size: .875rem; }
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Максим Машковский. Дневник питания для iOS и интерактивные прототипы мобильных интерфейсов.">
+  <meta name="description" content="Машковский Максим Андреевич, студент ГУАП группы 4616. Прикладной искусственный интеллект и наука о данных, iOS-разработка, проекты и достижения.">
   <meta name="theme-color" content="#f8f8f5">
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
@@ -21,7 +21,7 @@
       <nav class="site-nav" aria-label="Разделы портфолио">
         <a href="#home" aria-current="location">Главная</a>
         <a href="#about">Обо мне</a>
-        <a href="#work">Работы</a>
+        <a href="#work">Проекты</a>
         <a href="#contact">Контакты</a>
       </nav>
     </div>
@@ -30,12 +30,12 @@
   <main>
     <section class="hero shell" id="home" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Портфолио iOS</p>
+        <p class="eyebrow">Студент ГУАП, группа 4616</p>
         <h1 id="hero-title"><span>Максим</span> <span>Машковский</span></h1>
-        <p class="hero-lead">Проектирую интерфейсы для iOS.</p>
-        <p class="hero-description">Учусь на прикладной информатике и пишу на Swift. Здесь показываю свой дневник питания и три интерактивных прототипа.</p>
+        <p class="hero-lead">Разрабатываю для iOS. Изучаю возможности ИИ.</p>
+        <p class="hero-description">Учусь по программе «Прикладной искусственный интеллект и наука о данных». Хочу создавать мобильные приложения, которые помогают решать повседневные задачи с помощью данных и ИИ.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#work">Смотреть работы <svg class="button-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5 12 12m0-7v7H5"/></svg></a>
+          <a class="button button-primary" href="#work">Смотреть проекты </a>
           <a class="button button-outline" href="#contact">Связаться</a>
         </div>
       </div>
@@ -48,22 +48,55 @@
     </section>
 
     <section class="about shell" id="about" aria-labelledby="about-title">
-      <div class="about-copy">
-        <h2 id="about-title">Обо мне</h2>
-        <p id="authored-text">Я изучаю прикладную информатику в ГУАП и практикуюсь в разработке для iOS. Когда берусь за новый экран, сначала формулирую, какое действие пользователь должен выполнить и что ему для этого нужно увидеть. Затем собираю интерфейс и проверяю, удобно ли им пользоваться на маленьком дисплее. В учебных проектах использую SwiftUI и UIKit, работаю с REST API и разбираю ответы в формате JSON. В своём дневнике питания я вынес на главный экран дневную цель, текущую сумму калорий и историю записей. В трёх веб-прототипах показал другие сценарии: запуск таймера, ежедневную отметку привычек и выбор маршрута для прогулки.</p>
+      <div class="about-overview">
+        <div class="about-copy">
+          <h2 id="about-title">Обо мне</h2>
+          <p id="authored-text">Меня зовут Машковский Максим Андреевич. Я учусь в Санкт-Петербургском государственном университете аэрокосмического приборостроения, в группе 4616. Моё направление — 09.03.03 «Прикладная информатика», образовательная программа — «Прикладной искусственный интеллект и наука о данных».</p>
+          <p>Мне интересна разработка мобильных приложений. Практикуюсь в Swift, собираю интерфейсы на SwiftUI и UIKit, работаю с REST API и JSON. В своём дневнике питания я вынес на главный экран дневную цель по калориям, текущий результат и историю записей. Этот проект помогает мне связывать код с понятными пользовательскими задачами.</p>
+        </div>
+        <dl class="skills" aria-label="Навыки и инструменты">
+          <div><dt><svg class="line-icon" viewbox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"></rect><path d="M10 5.5h4m-3 13h2"></path></svg> Интерфейсы</dt><dd>SwiftUI, UIKit</dd></div>
+          <div><dt><svg class="line-icon" viewbox="0 0 24 24" aria-hidden="true"><path d="M8 7 3 12l5 5m8-10 5 5-5 5M14 4l-4 16"></path></svg> Язык</dt><dd>Swift</dd></div>
+          <div><dt><svg class="line-icon" viewbox="0 0 24 24" aria-hidden="true"><path d="M8 4H5v6l-2 2 2 2v6h3m8-16h3v6l2 2-2 2v6h-3m-5-8h2"></path></svg> Данные</dt><dd>REST API, JSON</dd></div>
+          <div><dt><svg class="line-icon" viewbox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="m7 9 3 3-3 3m6 0h4"></path></svg> Инструменты</dt><dd>Xcode, Git</dd></div>
+        </dl>
       </div>
-      <dl class="skills">
-        <div><dt><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10 5.5h4m-3 13h2"/></svg> Интерфейсы</dt><dd>SwiftUI, UIKit</dd></div>
-        <div><dt><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 3 12l5 5m8-10 5 5-5 5M14 4l-4 16"/></svg> Язык</dt><dd>Swift</dd></div>
-        <div><dt><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H5v6l-2 2 2 2v6h3m8-16h3v6l2 2-2 2v6h-3m-5-8h2"/></svg> Данные</dt><dd>REST API, JSON</dd></div>
-        <div><dt><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg> Инструменты</dt><dd>Xcode, Git</dd></div>
-      </dl>
+
+      <div class="education" aria-labelledby="education-title">
+        <h3 id="education-title">Моя образовательная программа</h3>
+        <div class="education-columns">
+          <div>
+            <h4>Как я её понимаю</h4>
+            <p>Для меня прикладной искусственный интеллект начинается с конкретной задачи. Сначала нужно понять проблему, собрать и подготовить данные, затем выбрать подходящий метод и проверить результат. Я воспринимаю программу как возможность соединить программирование, анализ данных и машинное обучение, чтобы разрабатывать полезные информационные системы.</p>
+            <p>Больше всего меня интересует путь от данных и модели до работающей функции приложения. Хочу разобраться, как оценивать качество моделей, учитывать ограничения данных и применять ИИ в мобильной разработке.</p>
+          </div>
+          <div>
+            <h4>Почему я выбрал это направление</h4>
+            <p>Мне нравится создавать приложения и видеть, как написанный код решает задачу пользователя. Интерес к программированию привёл меня к вопросам о том, как приложения могут анализировать информацию и помогать принимать решения. Поэтому я выбрал программу, в которой разработка связана с искусственным интеллектом и наукой о данных.</p>
+            <p>Учёба в ГУАП для меня — возможность дополнить практику разработки системной подготовкой по математике, алгоритмам и работе с данными, а затем использовать эти знания в собственных проектах.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="development">
+        <article class="career" aria-labelledby="career-title">
+          <h3 id="career-title">Профессиональные планы</h3>
+          <p id="career-main">После университета хочу развиваться как iOS-разработчик и создавать мобильные приложения с применением ИИ. Мне интересны задачи персонализации, анализа пользовательских данных и автоматизации повседневных действий.</p>
+          <p>В ближайшие годы планирую углубить знания Swift и архитектуры приложений, освоить основы Python, SQL и машинного обучения. Практическая цель — сделать законченный учебный проект с интеллектуальной функцией, проверить её качество и показать результат в портфолио.</p>
+        </article>
+        <article class="achievement" aria-labelledby="achievement-title">
+          <p class="achievement-year">Хабаровск, 2024</p>
+          <h3 id="achievement-title">Победа в городском конкурсе</h3>
+          <p class="achievement-result">Победитель городского конкурса по проектам по профилю «Информатика».</p>
+          <p>Для дальнейшего развития планирую участвовать в студенческих хакатонах и профильных мероприятиях, работать над командными проектами и расширять знания в области прикладного ИИ.</p>
+        </article>
+      </div>
     </section>
 
     <section class="work shell" id="work" aria-labelledby="work-title">
       <div class="section-heading">
-        <h2 id="work-title">Избранные работы</h2>
-        <p>Три учебных веб-прототипа. Каждый можно опробовать прямо на странице.</p>
+        <h2 id="work-title">Проекты и практика</h2>
+        <p>Учебные прототипы дополняют мой дневник питания для iOS, представленный на главном экране.</p>
       </div>
       <div class="project-grid">
         <article class="project">
@@ -72,7 +105,7 @@
             <span class="project-category">Продуктивность</span>
             <h3>Фокус</h3>
             <p>Таймер для 25 минут работы с возможностью поставить сессию на паузу.</p>
-            <button class="project-open" type="button" data-open="focus" aria-label="Открыть прототип «Фокус»">Открыть прототип <svg class="button-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12 12 3.5m-7 0h7v7"/></svg></button>
+            <button class="project-open" type="button" data-open="focus" aria-label="Открыть прототип «Фокус»">Открыть прототип </button>
           </div>
         </article>
         <article class="project">
@@ -81,7 +114,7 @@
             <span class="project-category">Привычки</span>
             <h3>Ритм</h3>
             <p>Список привычек на день и счётчик, который обновляется при каждой отметке.</p>
-            <button class="project-open" type="button" data-open="rhythm" aria-label="Открыть прототип «Ритм»">Открыть прототип <svg class="button-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12 12 3.5m-7 0h7v7"/></svg></button>
+            <button class="project-open" type="button" data-open="rhythm" aria-label="Открыть прототип «Ритм»">Открыть прототип </button>
           </div>
         </article>
         <article class="project">
@@ -90,7 +123,7 @@
             <span class="project-category">Прогулки</span>
             <h3>По пути</h3>
             <p>Подборка прогулочных маршрутов в Петербурге с фильтром по длительности.</p>
-            <button class="project-open" type="button" data-open="route" aria-label="Открыть прототип «По пути»">Открыть прототип <svg class="button-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12 12 3.5m-7 0h7v7"/></svg></button>
+            <button class="project-open" type="button" data-open="route" aria-label="Открыть прототип «По пути»">Открыть прототип </button>
           </div>
         </article>
       </div>
@@ -103,7 +136,7 @@
           <h2 id="contact-title">Связаться</h2>
           <p>Поделитесь отзывом о прототипах или предложите идею для учебного проекта.</p>
           <div class="contact-note">
-            <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            <svg class="line-icon" viewbox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m4 7 8 6 8-6"></path></svg>
             <span>После проверки данных можно открыть черновик письма в почтовом приложении.</span>
           </div>
         </div>
@@ -123,7 +156,7 @@
             <textarea id="sender-message" name="message" rows="4" placeholder="Напишите ваше сообщение" maxlength="700" aria-describedby="error-message" required></textarea>
             <p class="field-error" id="error-message" hidden></p>
           </div>
-          <button class="button button-primary" type="submit">Подготовить письмо <svg class="button-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12 12 3.5m-7 0h7v7"/></svg></button>
+          <button class="button button-primary" type="submit">Подготовить письмо </button>
           <p class="form-status" id="form-status" role="status"></p>
           <div class="draft-actions" id="draft-actions" hidden>
             <a class="button button-outline" id="open-draft">Открыть в почте</a>
@@ -143,10 +176,10 @@
       </div>
       <div class="footer-social" aria-label="Поделиться портфолио">
         <a class="social-link" data-share="telegram" href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Поделиться в Telegram" title="Поделиться в Telegram">
-          <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M20.73 4.47a.82.82 0 0 0-.84-.12L3.57 10.63c-.8.31-.81.82-.14 1.02l4.2 1.31L17.37 6.8c.46-.28.88-.13.53.17l-7.9 7.14-.3 4.25c.44 0 .64-.2.89-.44l2.1-2.01 4.38 3.24c.8.44 1.36.21 1.55-.73l2.75-12.98a.8.8 0 0 0-.64-.97Z"/></svg>
+          <svg viewbox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M20.73 4.47a.82.82 0 0 0-.84-.12L3.57 10.63c-.8.31-.81.82-.14 1.02l4.2 1.31L17.37 6.8c.46-.28.88-.13.53.17l-7.9 7.14-.3 4.25c.44 0 .64-.2.89-.44l2.1-2.01 4.38 3.24c.8.44 1.36.21 1.55-.73l2.75-12.98a.8.8 0 0 0-.64-.97Z"></path></svg>
         </a>
         <a class="social-link" data-share="vk" href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="Поделиться во ВКонтакте" title="Поделиться во ВКонтакте">
-          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.3 17.7c-6.23 0-9.78-4.12-9.93-10.97h3.1c.1 5.02 2.37 7.15 4.17 7.59V6.73h2.91v4.33c1.78-.19 3.67-2.17 4.3-4.33h2.91a8.4 8.4 0 0 1-3.95 5.45c1.31.62 3.45 2.27 4.3 5.52h-3.2c-.72-2.11-2.44-3.75-4.36-3.97v3.97z"/></svg>
+          <svg viewbox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.3 17.7c-6.23 0-9.78-4.12-9.93-10.97h3.1c.1 5.02 2.37 7.15 4.17 7.59V6.73h2.91v4.33c1.78-.19 3.67-2.17 4.3-4.33h2.91a8.4 8.4 0 0 1-3.95 5.45c1.31.62 3.45 2.27 4.3 5.52h-3.2c-.72-2.11-2.44-3.75-4.36-3.97v3.97z"></path></svg>
         </a>
       </div>
     </div>
